@@ -1,0 +1,253 @@
+body {
+    background-color: #20453e;
+    /* background-image: url(./images/bg.webp); */
+    background-image: 
+    linear-gradient(rgba(32, 69, 62, 0.9), rgba(32, 69, 62, 0.9)), /* Lớp phủ màu rõ hơn */
+    url(./images/background-full.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-family: "Raleway", sans-serif;
+    font-size: 14px;
+}
+
+.banner {
+    background-color: rgb(111 13 4);
+}
+.menu-title {
+    background-color: rgb(111 13 4);
+    text-align: center;
+    color: #dbb155;
+    text-transform: uppercase;
+    padding: 20px;
+    font-weight: 600;
+    font-size: 32px;
+}
+
+.menu-list-nav ul {
+    list-style: none;
+    color: #dbb155;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.menu-list-nav ul li {
+    border: 0.5px solid #dbb155;
+    border-radius: 4px;
+    padding: 6px 10px;
+    transition: .3s;
+    cursor: pointer;
+    text-transform: uppercase;
+    overflow: hidden;
+    text-align: center;
+}
+
+.menu-list-nav ul li:hover {
+    /* background-color: #a85368; */
+    background-color: rgb(111 13 4);
+}
+.banner-background {
+    background-image: url(./images/banner.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.banner-background::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Lớp phủ màu đen với độ trong suốt 50% */
+    z-index: 1; /* Đặt phía sau nội dung của banner */
+}
+.content-slider {
+    position: relative;
+    margin: auto;
+    text-align: center;
+    z-index: 2;
+}
+.content-slider .title {
+    margin: 0;
+    color: #fff;
+    font-size: 50px;
+    font-weight: 600;
+    display: block;
+    /* font-family: 'Dancing Script', cursive; */
+}
+.content-slider .content {
+    margin-bottom: 15px;
+    color: #fff;
+    font-size: 20px;
+    display: block;
+    letter-spacing: 2px;
+}
+.content-slider a {
+    display: inline-block;
+    height: 45px;
+    min-width: 180px;
+    color: #fff;
+    -webkit-transition: all .4s ease;
+    -o-transition: all .4s ease;
+    transition: all .4s ease;
+    border-radius: 8px;
+    background-color: #dbb155;
+    font-size: 15px;
+    line-height: 45px;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+.menu-list-nav ul li.active {
+    background-color: rgb(111 13 4);
+}
+
+.order-content-prices-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.view-detail {
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    color: #FFFFFF;
+    letter-spacing: 1px;
+    background-color: #315f56;
+    padding: 4px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.order {
+    background-color: #163d36;
+    border: .5px solid transparent;
+    border-radius: 4px;
+}
+.order:hover {
+    border: .5px solid #dbb155;
+}
+.order-img {
+    text-align: center;
+    padding: 5px;
+}
+.order-img img{
+    margin: auto;
+    text-align: center;
+    max-width: 100%;
+    height: 230px;
+    object-fit: contain;
+    border-radius: 4px;
+    /* border-top-left-radius: 4px;
+    border-top-right-radius: 4px; */
+    object-position: center center;
+}
+.order-img img.default-image{
+    object-fit: cover;
+}
+
+
+.order-content {
+    padding: 0.7rem 0.8rem 0.5rem 0.8rem;
+}
+
+.order-content-title {
+    font-family: "Raleway", sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #FFFFFF;
+    letter-spacing: 1px;
+    line-height: 17px;
+    height: 55px;
+    text-transform: uppercase;
+    display: block;
+    flex-grow: 1;
+}
+.order-content-prices .label {
+    display: block;
+    font-family: "Montserrat", sans-serif;
+    font-size: 9px;
+    text-transform: uppercase;
+    color: #B48A78;
+    letter-spacing: 1px;
+}
+.order-content-prices .prices {
+    display: block;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    color: #FFFFFF;
+    letter-spacing: 1px;
+}
+
+.modal-content {
+    background-color: #163d36;
+    color: #fff;
+}
+.btn-close {
+    color: #fff;
+}
+.btn-close {
+    filter: invert(1); /* Chuyển màu đen sang trắng */
+    opacity: 1; /* Tăng độ rõ của nút */
+}
+
+.btn-close:hover {
+    filter: invert(1) brightness(1.2); /* Làm sáng hơn khi hover */
+}
+
+/* Footer */
+.footer {
+    background-color: rgb(111 13 4);
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+  }
+  
+  .footer-content {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+  }
+  
+  .footer-link {
+    color: #dbb155;
+    font-size: 18px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .footer-link i {
+    font-size: 24px;
+  }
+  
+  .footer-link:hover {
+    color: #f39c12; /* Màu khi hover */
+  }
+
+  
+@media screen and (max-width: 767px) {
+    .banner-background {
+        height: 80vh;
+        padding: 15px;
+    }
+    .menu-list-nav ul {
+        display: grid;
+        padding-left: 0;
+        grid-template-columns: 1fr 1fr;
+    }
+    .banner img {
+        width: 125px;
+    }
+    .menu-title {
+        font-size: 24px;
+    }
+}
